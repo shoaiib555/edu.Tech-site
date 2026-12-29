@@ -1,0 +1,175 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--------------- Navbar ---------------->
+    <header class="section-navbar">
+      <div class="container">
+        <div class="navbar-brand">
+          <a href="index.html">
+            <img src="images/logo.jpg" alt="Edu.Tech" class="logo" />
+          </a>
+        </div>
+
+        <button class="menu-btn" id="menuBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="navbar" id="navbar">
+          <ul>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!--------------- About Intro Section ---------------->
+      <section class="sec-about">
+        <div class="container">
+          <h2 class="common-sec-heading">About Edu. Tech</h2>
+          <p class="common-sec-subheading">
+            Guiding Your Learning Journey through Research, Design, and
+            Development Excellence.
+          </p>
+
+          <div class="about-intro grid grid-2-col">
+            <div class="about-intro-img">
+              <img src="images/about-img.jpg" alt="About AXE Technologies" />
+            </div>
+            <div class="about-intro-text">
+              <h3 class="common-sec-title">Our Mission & Vision</h3>
+              <p>
+                Edu. Tech is an online learning platform focused on practical
+                skills in programming, artificial intelligence, and digital
+                marketing.
+              </p>
+              <p>
+                We believe every student deserves clear guidance, real-world
+                projects, and affordable access to modern technology education.
+              </p>
+              <a href="services.html" class="btn">Explore Courses</a>
+            </div>
+          </div>
+
+          <!--------------- Process Cards Section ---------------->
+          <div class="card-container grid grid-3-col">
+            <div class="about-card">
+              <div class="icon-container">
+                <img src="images/research.png" alt="Research" />
+              </div>
+              <h3 class="common-sec-title">Research</h3>
+              <p>
+                We start by learning what you need. We look at what's new and
+                exciting in learning and choose topics that match what you want
+                to learn.
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="icon-container">
+                <img src="images/design.png" alt="Design" />
+              </div>
+              <h3 class="common-sec-title">Design</h3>
+              <p>
+                Next, we make the lessons. We make them fun and interesting for
+                you. We make sure they work for different ways people like to
+                learn.
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="icon-container">
+                <img src="images/dev.png" alt="Development" />
+              </div>
+              <h3 class="common-sec-title">Development</h3>
+              <p>
+                After that, we turn the lessons into things you can use online.
+                We use the latest tools to make sure they work well and make you
+                happy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--------------- Footer ---------------->
+    <footer>
+      <div class="footer-container grid grid-4-col">
+        <div class="brand-card">
+          <a href="index.html" class="footer-heading">Edu.Tech</a>
+          <p>
+            Let's revolutionize the way you study with Edu. Technologies.
+            Accessible tech education for everyone.
+          </p>
+          <div class="footer-social-icon">
+            <a href="https://facebook.com" target="_blank"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a href="https://youtube.com" target="_blank"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="https://instagram.com" target="_blank"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="links-card">
+          <h3>Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="links-card">
+          <h3>Courses</h3>
+          <ul>
+            <li><a href="services.html">Python</a></li>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">Digital Marketing</a></li>
+            <li><a href="services.html">Artificial Intelligence</a></li>
+          </ul>
+        </div>
+        <div class="links-card">
+          <h3>Blogs</h3>
+          <ul>
+            <li><a href="blog.html">Latest Articles</a></li>
+            <li><a href="blog.html">Coding Tips</a></li>
+            <li><a href="blog.html">Career Guides</a></li>
+            <li><a href="contact.html">Free Bootcamp</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
