@@ -4,7 +4,7 @@
 
 ## 🔗 Live Demo
 
-[View Live Website]()
+[View Live Website](https://edutech-site55.vercel.app/)
 
 ## 📄 Pages Included
 
@@ -21,7 +21,7 @@
 
 - Fully responsive layout for desktop, tablet (`768px`), and mobile (`480px`) screens.
 - Interactive mobile hamburger navigation menu.
-- Dynamic rendering of courses and blogs using JavaScript arrays (`.map()` / `.forEach()`).
+- Dynamic rendering of courses using JavaScript arrays (`.map()` / `.forEach()`) and dynamic method an functions.
 - Category-based course filtering and URL parameter-based course details view.
 - validation on the Contact page.
 
@@ -30,8 +30,6 @@
 - **HTML5:**
 - **CSS3:**
 - **JavaScript (ES6+):**
-- **Swiper.js **
-- **Google Fonts:**
 - **Font Awesome:**
 
 **Run the project:**
