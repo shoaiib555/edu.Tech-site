@@ -1,12 +1,12 @@
-# Edu. Tech — (An Old Project 2024)
+# Edu. Tech — (An Old Project 2025)
 
-**Note:** This is an old beginner-level practice project built in **2024** to practice core frontend web development fundamentals (HTML5, CSS3, and Vanilla JavaScript).
+**Note:** This is an old beginner-level practice project built in **2025** to practice core frontend web development fundamentals (HTML5, CSS3, and Vanilla JavaScript).
 
-## 🔗 Live Demo
+## Live Demo
 
 [View Live Website](https://edutech-site55.vercel.app/)
 
-## 📄 Pages Included
+## Pages Included
 
 - **Home (`index.html`):** Hero banner, company process (Research, Design, Development), featured courses, Why Choose Us, and Expert Team section.
 - **About Us (`about.html`):** Mission, vision, and teaching methodology.
@@ -17,7 +17,7 @@
 
 ## Features
 
-## ✨ Key Features
+## Key Features
 
 - Fully responsive layout for desktop, tablet (`768px`), and mobile (`480px`) screens.
 - Interactive mobile hamburger navigation menu.
