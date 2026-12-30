@@ -78,8 +78,8 @@ section {
 /*------------- reusable classes ------------*/
 .btn {
   display: inline-block;
-  font-size: 1.8rem;
-  padding: 1rem 1.6rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+  padding: 1rem 1.3rem;
   background-color: var(--main-blue-color);
   color: var(--white-color);
   border-radius: 0.6rem;
@@ -203,12 +203,12 @@ section {
 }
 
 .hero-content .hero-para {
-  font-size: 1.5rem;
+  font-size: clamp(1rem, 2vw, 1.5rem);
   letter-spacing: 0.2rem;
   font-weight: 300;
   color: var(--white-color);
   margin: 2rem 0 5rem 0;
-  text-align: justify;
+  /* text-align: justify; */
 }
 
 .hero-img-sec img {
@@ -388,6 +388,21 @@ section {
   background-color: var(--bnt-hover-bg-color);
 }
 
+#courseDetailsBox {
+  background-color: var(--supporting-color);
+  width: 100%;
+  padding: 3rem 10rem;
+  margin-top: 5rem
+}
+
+.details-badges {
+  margin-top: clamp(2rem, 8vw, 3rem);
+}
+
+.enroll-btn {
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
 /*======================= Why Choose us =======================*/
 .sec-why-choose {
   text-align: center;
@@ -469,6 +484,7 @@ section {
 .sec-blogs {
   text-align: center;
   background-color: var(--supporting-color);
+  padding-inline: 10px;
 }
 
 .sec-blogs .grid {
@@ -492,7 +508,7 @@ section {
 
 .blog-card img {
   width: 100%;
-  height: 20rem;
+  height: 16rem;
   object-fit: cover;
   display: block;
 }
@@ -500,12 +516,12 @@ section {
 .blog-card .blog-date {
   display: flex;
   justify-content: space-between;
-  margin-top: 1.6rem;
+  margin-top: 0.5rem;
   font-size: 1.4rem;
 }
 
 .blog-content {
-  padding: 1.4rem 2.4rem 2.4rem;
+  padding: 1rem 2rem 1.2rem;
   text-align: start;
 }
 
@@ -691,6 +707,19 @@ footer h3 {
   transform: scale(1.05);
 }
 
+.footer-contact {
+  margin-bottom: 2rem;
+}
+
+.footer-contact p {
+  color: var(--white-color);
+  font-size: 1.4rem;
+  margin: 0.8rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
 /*======================= Responsiveness =======================*/
 @media (max-width: 768px) {
   html {
@@ -790,6 +819,10 @@ footer h3 {
     font-size: 50%;
   }
 
+  .btn {
+    padding: 0.85rem 1rem;
+  }
+
   .section-hero .hero-img-sec img {
     width: 85%;
 
@@ -809,6 +842,11 @@ footer h3 {
 
   .sec-contact-homepage {
     width: 92%;
+  }
+
+  #courseDetailsBox {
+    padding: 2rem;
+    margin-top: 5rem
   }
 
   footer .grid {
