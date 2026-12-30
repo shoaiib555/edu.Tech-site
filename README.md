@@ -6,6 +6,11 @@
 
 [View Live Website](https://edutech-site55.vercel.app/)
 
+## Screenshots
+
+![Home Page](./images/home.png)
+![Services Page](./images/services.png)
+
 ## Pages Included
 
 - **Home (`index.html`):** Hero banner, company process (Research, Design, Development), featured courses, Why Choose Us, and Expert Team section.
