@@ -22,7 +22,7 @@ const displayCourses = (list) => {
           <div class="icon"><i class="fa-solid ${course.icon}"></i></div>
           <h3 class="common-sec-title">${course.title}</h3>
           <p>${course.description}</p>
-          <a href="course-details.html?id=${course.id}" class="details-btn">View Details</a>
+          <a href="course-details.html?id=${course.id}" class="details-btn btn">View Details</a>
         </div>
       `,
     )
@@ -34,8 +34,8 @@ if (coursesGrid) {
 
   filterButtons.forEach((button) => {
     button.addEventListener("click", () => {
-      // filterButtons.forEach((btn) => btn.classList.remove("active"));
-      // button.classList.add("active");
+      filterButtons.forEach((btn) => btn.classList.remove("active"));
+      button.classList.add("active");
 
       const category = button.getAttribute("data-category");
       const filtered =
@@ -70,7 +70,7 @@ if (courseDetailsBox) {
     <p>${course.description}</p>
     <h3 class="common-sec-title">What You Will Learn:</h3>
     <ul class="syllabus-list">${topicsHTML}</ul>
-    <a href="contact.html" class="btn">Enroll Now</a>
+    <a href="contact.html" class="btn enroll-btn">Enroll Now</a>
   `;
 }
 
@@ -94,6 +94,7 @@ function displayBlogs(list) {
             </div>
             <h3 class="common-sec-title">${blog.title}</h3>
             <p>${blog.description}</p>
+            <a href="blog-details.html" class="details-btn btn">Read More</a>
           </div>
         </div>
       `;
